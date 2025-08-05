@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "autoname": "format:DR-{###}",
  "creation": "2025-07-26 22:09:04.111076",
@@ -9,6 +10,7 @@
   "enabled",
   "first_name",
   "license_number",
+  "full_name",
   "column_break_sptm",
   "last_name",
   "phone_number",
@@ -51,14 +53,22 @@
   },
   {
    "fieldname": "profile_image",
-   "fieldtype": "Attach",
+   "fieldtype": "Attach Image",
    "label": "Profile Image"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Full Name",
+   "options": "f\"{doc.first_name} {doc.last_name}\""
   }
  ],
  "grid_page_length": 50,
+ "image_field": "profile_image",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-27 00:12:21.248632",
+ "modified": "2025-07-27 22:45:46.585545",
  "modified_by": "Administrator",
  "module": "Rentals",
  "name": "Driver",

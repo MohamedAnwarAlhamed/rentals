@@ -1,0 +1,13 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<h1>hello</h1>
+
+{% set user = frappe.session %}
+<ul>
+    <li>Welcome, {{ user }}!</li>
+
+    <h1>{{ my_secret_emoji }}</h1>
+
+</ul>
+{% endblock %}
